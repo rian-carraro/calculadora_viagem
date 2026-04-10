@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow">
+            <div class="card-body">
+                <h1 class="text-center mb-4">Calculadora de viagem</h1>
+
+                <form method="POST">
+                    <div class="mb-3">
+                        <label for="km" class="form-label">Valor total da km</label>
+                        <input
+                            type="number"
+                            step="0.01"
+                            class="form-control"
+                            id="km"
+                            name="km"
+                            placeholder="Ex: 100 km"
+                            required
+                        >
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="km_l" class="form-label">Quantidade de km_l</label>
+                        <input
+                            type="number"
+                            class="form-control"
+                            id="km_l"
+                            name="km_l"
+                            placeholder="Ex: 10"
+                            required
+                        >
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="valor" class="form-label">Valor do Litro</label>
+                        <input
+                            type="number"
+                            step="0.01"
+                            class="form-control"
+                            id="valor"
+                            name="valor"
+                            placeholder="Ex: R$5"
+                            required
+                        >
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <button type="submit" class="btn btn-primary w-100">Calcular</button>
+                        <button type="reset" class="btn btn-secondary w-100">Limpar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
